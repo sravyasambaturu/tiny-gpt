@@ -1,0 +1,43 @@
+# Tiny GPT
+
+A small character-level, decoder-only Transformer written in PyTorch, trained on books by Jane Austen.
+It continues text in that style. 
+
+## Results
+
+| Model | Parameters | Validation loss |
+| --- | --- | --- |
+| Bigram baseline | TODO | TODO |
+| Tiny GPT | TODO | TODO |
+
+
+## Run it
+
+    pip install -r requirements.txt
+    python generate.py "It is a truth"
+    uvicorn app:app            # API, try http://127.0.0.1:8000/docs
+    python ui.py               # web page
+
+
+## Data
+
+Five novels by Jane Austen, downloaded as plain-text UTF-8 from Project Gutenberg in December 2026.
+
+| Book | Source | Used for |
+| --- | --- | --- |
+| Pride and Prejudice | https://www.gutenberg.org/ebooks/1342 | Training |
+| Emma | https://www.gutenberg.org/ebooks/158 | Training |
+| Sense and Sensibility | https://www.gutenberg.org/ebooks/161 | Training |
+| Northanger Abbey | https://www.gutenberg.org/ebooks/121 | Training |
+| Persuasion | https://www.gutenberg.org/ebooks/105 | Validation only |
+
+The book files are not included in this repository.
+
+    python clean.py
+    python train.py --steps 5000
+
+## Experiments
+
+TODO: 
+
+
