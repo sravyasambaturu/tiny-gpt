@@ -36,6 +36,13 @@ The book files are not included in this repository.
     python clean.py
     python train.py --steps 5000
 
+## Data checks
+
+- Training text: 2,666,255 characters from four novels, with 80 distinct characters.
+- Rare symbols (é, à, ï, œ, £, &, digits) appear normally in the text, so they were kept.
+- Leakage check: none of 710 validation paragraphs (over 200 characters each) appears in the training text.
+- Duplicate check: all five source files have different MD5 checksums.
+
 ## Experiments
 
 TODO: 
