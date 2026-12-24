@@ -105,3 +105,22 @@ The weights are saved in `runs/gpt/model.pt` and the settings and vocabulary in 
 </details>
 
 All examples use temperature 0.8 and length 300.
+
+<details>
+<summary>Effect of temperature</summary>
+
+Same prompt ("It is a truth"), length 300.
+
+**0.3: safer and repetitive**
+
+![Temperature 0.3](docs/examples/temp03.png)
+
+**800: length increase**
+
+![Temperature 0.8](docs/examples/temp80.png)
+
+**1.2: more varied, more mistakes**
+
+![Temperature 1.2](docs/examples/temp12.png)
+
+</details>
