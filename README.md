@@ -65,6 +65,19 @@ Why I ran this: to measure how much data cleaning affects validation loss when t
 
 Cleaned data gave a validation loss 0.135 lower. Part of this is likely because the validation text is cleaned too, so the raw model faced unfamiliar line breaks and punctuation. This is one run of each.
 
+#### Removing the causal mask
+
+| Model | Train loss | Validation loss |
+| --- | --- | --- |
+| With mask | 1.175 | 1.343 |
+| Without mask | 0.029 | 0.030 |
+
+Without the mask, the model can see the character it is asked to predict, so the loss is misleadingly low. When generating, that character does not exist yet, and the output degrades:
+
+> It is a truthtttttUttttttttttttttttttttttttttttttttttttttttttttt th gonveclintline fant entition
+
+Lesson: low validation loss means little if information leaks from the answer.
+
 
 
 
