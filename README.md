@@ -7,9 +7,10 @@ It continues text in that style.
 
 | Model | Parameters | Validation loss |
 | --- | --- | --- |
-| Bigram baseline | TODO | TODO |
-| Tiny GPT | TODO | TODO |
+| Bigram baseline | 6,400 | 2.397 |
+| Tiny GPT | 820,560 | 1.343 |
 
+![Loss curve](runs/gpt/loss.png)
 
 ## Run it
 
