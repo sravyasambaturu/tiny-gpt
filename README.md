@@ -12,6 +12,12 @@ It continues text in that style.
 
 ![Loss curve](runs/gpt/loss.png)
 
+Sample (prompt "It is a truth", temperature 0.8):
+
+> It is a truth a summer angance of her friend, the pianoforte.
+>
+> "Very true beautiful two woman on character in her increasing to by the time before her most put herself many than we can any much apprehension on her necline, she had she had received to by her heart sisters.
+
 ## Run it
 
     pip install -r requirements.txt
@@ -46,6 +52,6 @@ The book files are not included in this repository.
 
 ## Experiments
 
-TODO: 
+
 
 
