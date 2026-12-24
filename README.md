@@ -78,6 +78,18 @@ Without the mask, the model can see the character it is asked to predict, so the
 
 Lesson: low validation loss means little if information leaks from the answer.
 
+### Model
+
+| Setting | Value |
+| --- | --- |
+| Layers / heads | 4 / 4 |
+| Embedding size | 128 |
+| Context length | 64 characters |
+| Vocabulary | 80 characters |
+| Parameters | 820,560 |
+| Training | 5,000 steps, batch size 32, AdamW, learning rate 0.001 |
+
+The weights are saved in `runs/gpt/model.pt` and the settings and vocabulary in `runs/gpt/config.json`. Package versions are pinned in `requirements.txt`.
 
 
 
