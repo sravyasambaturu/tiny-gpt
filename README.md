@@ -3,7 +3,7 @@
 A small character-level, decoder-only Transformer written in PyTorch, trained on books by Jane Austen.
 It continues text in that style. 
 
-![alt text](image.png)
+![Tiny GPT UI](docs/examples/image.png)
 
 ### Results
 
