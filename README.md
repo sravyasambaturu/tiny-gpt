@@ -1,9 +1,9 @@
-# Tiny GPT
+## Tiny GPT
 
 A small character-level, decoder-only Transformer written in PyTorch, trained on books by Jane Austen.
 It continues text in that style. 
 
-## Results
+### Results
 
 | Model | Parameters | Validation loss |
 | --- | --- | --- |
@@ -18,7 +18,7 @@ Sample (prompt "It is a truth", temperature 0.8):
 >
 > "Very true beautiful two woman on character in her increasing to by the time before her most put herself many than we can any much apprehension on her necline, she had she had received to by her heart sisters.
 
-## Run it
+### Run it
 
     pip install -r requirements.txt
     python generate.py "It is a truth"
@@ -26,7 +26,7 @@ Sample (prompt "It is a truth", temperature 0.8):
     python ui.py               # web page
 
 
-## Data
+### Data
 
 Five novels by Jane Austen, downloaded as plain-text UTF-8 from Project Gutenberg in December 2026.
 
@@ -43,14 +43,27 @@ The book files are not included in this repository.
     python clean.py
     python train.py --steps 5000
 
-## Data checks
+### Data checks
 
 - Training text: 2,666,255 characters from four novels, with 80 distinct characters.
 - Rare symbols (é, à, ï, œ, £, &, digits) appear normally in the text, so they were kept.
 - Leakage check: none of 710 validation paragraphs (over 200 characters each) appears in the training text.
 - Duplicate check: all five source files have different MD5 checksums.
 
-## Experiments
+### Experiments
+
+#### Clean vs raw data
+
+Same model, settings, vocabulary (104 characters) and validation text (cleaned Persuasion). 5,000 steps each.
+
+| Training text | Train loss | Validation loss |
+| --- | --- | --- |
+| Raw | 1.234 | 1.467 |
+| Cleaned | 1.178 | 1.332 |
+
+Why I ran this: to measure how much data cleaning affects validation loss when the model and settings stay the same.
+
+Cleaned data gave a validation loss 0.135 lower. Part of this is likely because the validation text is cleaned too, so the raw model faced unfamiliar line breaks and punctuation. This is one run of each.
 
 
 
