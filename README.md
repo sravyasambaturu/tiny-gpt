@@ -91,5 +91,17 @@ Lesson: low validation loss means little if information leaks from the answer.
 
 The weights are saved in `runs/gpt/model.pt` and the settings and vocabulary in `runs/gpt/config.json`. Package versions are pinned in `requirements.txt`.
 
+<details>
+<summary>More example prompts</summary>
 
+![It is a truth](docs/examples/prompt1.png)
+![Elizabeth looked at him and](docs/examples/prompt2.png)
+![Mr. Darcy was](docs/examples/prompt3.png)
+![My dear Emma](docs/examples/prompt4.png)
+![The next morning, Catherine](docs/examples/prompt5.png)
+![I cannot believe that](docs/examples/prompt6.png)
+![Dear Sir](docs/examples/prompt7.png)
 
+</details>
+
+All examples use temperature 0.8 and length 300.
