@@ -3,6 +3,8 @@
 A small character-level, decoder-only Transformer written in PyTorch, trained on books by Jane Austen.
 It continues text in that style. 
 
+![alt text](image.png)
+
 ### Results
 
 | Model | Parameters | Validation loss |
@@ -125,7 +127,7 @@ Same prompt ("It is a truth"), length 300.
 
 </details>
 
-## Run with Docker
+### Run with Docker
 
 Build the image and start the API:
 
