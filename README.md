@@ -124,3 +124,23 @@ Same prompt ("It is a truth"), length 300.
 ![Temperature 1.2](docs/examples/temp12.png)
 
 </details>
+
+## Run with Docker
+
+Build the image and start the API:
+
+```bash
+docker build -t tiny-gpt .
+docker run --rm -p 8000:8000 tiny-gpt
+```
+
+Then open http://127.0.0.1:8000/docs to try it in the browser, or call it from a second terminal:
+
+```bash
+curl http://127.0.0.1:8000/health
+curl -X POST http://127.0.0.1:8000/generate -H "Content-Type: application/json" -d '{"prompt":"It is a truth"}'
+```
+
+On WSL, if `curl` cannot connect, use `curl.exe` instead.
+
+Press Ctrl+C to stop the container.
